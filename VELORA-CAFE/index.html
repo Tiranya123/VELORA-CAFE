@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VELORA Café — thoughtfully brewed coffee, fresh pastries and slow moments. Explore our menu and visit us.">
+  <meta name="theme-color" content="#17120f">
+  <title>VELORA Café | Coffee, Comfort & Good Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little pause, a better day. <span>— Visit VELORA today</span></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="VELORA Café home">VELORA<span>.</span><small>COFFEE & COMPANY</small></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a class="nav-cta" href="#visit">Find a Table <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Coffee and pastries on a café table"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow light-eyebrow"><span></span> YOUR NEIGHBOURHOOD COFFEE HOUSE</p>
+        <h1>Good coffee.<br><em>Better</em> moments.</h1>
+        <p class="hero-copy">A warm corner for slow mornings, meaningful conversations and your next favourite cup.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#menu">Explore our menu <span>↗</span></a>
+          <a class="text-link light-link" href="#story">Discover VELORA <span>↓</span></a>
+        </div>
+      </div>
+    
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="container intro-grid">
+        <div class="intro-label reveal">
+          <p class="eyebrow">A PLACE TO SLOW DOWN</p>
+          <span class="vertical-line"></span>
+          <p class="small-note">EST. 2024<br>MADE FOR EVERY DAY</p>
+        </div>
+        <div class="intro-copy reveal">
+          <h2>Not just a coffee stop.<br><em>A feeling.</em></h2>
+          <p>At VELORA, we believe the little things make a day special. The first sip of a perfectly made coffee, a pastry shared with a friend, or a quiet moment just for you.</p>
+          <p>We bring together carefully selected beans, fresh ingredients and genuine hospitality to create a space that feels like your own.</p>
+          <a class="text-link dark-link" href="#visit">Come say hello <span>↗</span></a>
+        </div>
+        <div class="intro-photo reveal">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85" alt="Warm and welcoming café interior" loading="lazy">
+          <div class="photo-caption">A little space for the everyday.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">MADE FRESH, SERVED WITH CARE</p><h2>Something for <em>every mood.</em></h2></div>
+          <p>From your daily espresso to a slow weekend brunch, find a new favourite at VELORA.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" data-category="coffee" role="tab" aria-selected="true">Coffee</button>
+          <button class="menu-tab" data-category="tea" role="tab" aria-selected="false">Tea & More</button>
+          <button class="menu-tab" data-category="bites" role="tab" aria-selected="false">Sweet Bites</button>
+        </div>
+
+<div class="menu-grid" id="menuGrid">
+
+    <!-- COFFEE -->
+
+    <article class="menu-card" data-type="coffee">
+        <img src="images/menu/velora-cappuccino.jpg"
+             alt="Velora Cappuccino" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Velora Cappuccino</h3>
+                <p>Rich espresso, silky milk foam</p>
+            </div>
+            <strong>Rs. 850</strong>
+        </div>
+    </article>
+
+    <article class="menu-card" data-type="coffee">
+        <img src="images/menu/classic-iced-latte.jpg"
+             alt="Classic Iced Latte" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Classic Iced Latte</h3>
+                <p>Double espresso, chilled milk</p>
+            </div>
+            <strong>Rs. 950</strong>
+        </div>
+    </article>
+
+    <article class="menu-card" data-type="coffee">
+        <img src="images/menu/slow-brew.jpg"
+             alt="Slow Brew Coffee" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Slow Brew</h3>
+                <p>Single-origin, hand poured</p>
+            </div>
+            <strong>Rs. 900</strong>
+        </div>
+    </article>
+
+
+    <!-- TEA & MORE -->
+
+    <article class="menu-card" data-type="tea" hidden>
+        <img src="images/menu/garden-green-tea.jpg"
+             alt="Garden Green Tea" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Garden Green Tea</h3>
+                <p>Light, floral and refreshing</p>
+            </div>
+            <strong>Rs. 700</strong>
+        </div>
+    </article>
+
+    <article class="menu-card" data-type="tea" hidden>
+        <img src="images/menu/peach-iced-tea.jpg"
+             alt="Peach Iced Tea" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Peach Iced Tea</h3>
+                <p>Black tea, peach and citrus</p>
+            </div>
+            <strong>Rs. 800</strong>
+        </div>
+    </article>
+
+    <article class="menu-card" data-type="tea" hidden>
+        <img src="images/menu/velvet-matcha.jpg"
+             alt="Velvet Matcha" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Velvet Matcha</h3>
+                <p>Earthy matcha, creamy milk</p>
+            </div>
+            <strong>Rs. 1,000</strong>
+        </div>
+    </article>
+
+
+    <!-- SWEET BITES -->
+
+    <article class="menu-card" data-type="bites" hidden>
+        <img src="images/menu/butter-croissant.jpg"
+             alt="Fresh Butter Croissant" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Butter Croissant</h3>
+                <p>Flaky, golden and buttery</p>
+            </div>
+            <strong>Rs. 650</strong>
+        </div>
+    </article>
+
+    <article class="menu-card" data-type="bites" hidden>
+        <img src="images/menu/chocolate-cake.jpg"
+             alt="Chocolate Cake" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Chocolate Cake</h3>
+                <p>Soft layers, rich ganache</p>
+            </div>
+            <strong>Rs. 1,100</strong>
+        </div>
+    </article>
+
+    <article class="menu-card" data-type="bites" hidden>
+        <img src="images/menu/berry-cheesecake.jpg"
+             alt="Berry Cheesecake" loading="lazy">
+        <div class="menu-card-info">
+            <div>
+                <h3>Berry Cheesecake</h3>
+                <p>Vanilla cream, berry compote</p>
+            </div>
+            <strong>Rs. 1,200</strong>
+        </div>
+    </article>
+
+</div>
+
+
+       
+    <section class="quote-section">
+      <div class="quote-bg"></div>
+      <div class="quote-content reveal">
+        <p class="eyebrow light-eyebrow">THE VELORA WAY</p>
+        <blockquote>“Take a moment.<br>Make it <em>yours.</em>”</blockquote>
+        <span>GOOD THINGS TAKE A LITTLE TIME</span>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">A GLIMPSE INSIDE</p><h2>Little moments, <em>beautifully brewed.</em></h2></div>
+          <p>Come for the coffee. Stay for the atmosphere.</p>
+        </div>
+        <div class="gallery-grid">
+          <img class="gallery-tall reveal" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=85" alt="Café seating and interior" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=800&q=85" alt="Coffee being prepared" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=85" alt="Café table and coffee" loading="lazy">
+          <img class="gallery-wide reveal" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85" alt="Barista making coffee" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section section-pad" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-copy reveal">
+          <p class="eyebrow">YOUR TABLE IS WAITING</p>
+          <h2>Make yourself<br><em>at home.</em></h2>
+          <p>Drop by for your morning coffee, catch up with a friend or take a well-deserved pause. We'd love to see you.</p>
+          <div class="visit-details">
+            <div><span class="detail-label">FIND US</span><p>123 Coffee Lane, Colombo, Sri Lanka</p></div>
+            <div><span class="detail-label">OPENING HOURS</span><p>Monday – Sunday<br>9:00 AM – 9:00 PM</p></div>
+            <div><span class="detail-label">GET IN TOUCH</span><p><a href="tel:+94112345678">+94 11 234 5678</a><br><a href="mailto:hello@veloracafe.com">hello@veloracafe.com</a></p></div>
+          </div>
+          <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Colombo+Sri+Lanka" target="_blank" rel="noopener">Get directions <span>↗</span></a>
+        </div>
+        <div class="visit-image reveal">
+          <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1000&q=85" alt="Cozy café seating area" loading="lazy">
+          <div class="visit-stamp">GOOD<br>COFFEE<br>GOOD<br>COMPANY</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-inner">
+        <div><p class="eyebrow light-eyebrow">A NOTE FROM VELORA</p><h2>Good things are<br><em>brewing.</em></h2><p>Join our little list for café news, seasonal specials and more.</p></div>
+        <form class="newsletter-form" id="newsletterForm">
+          <label class="sr-only" for="newsletterEmail">Your email address</label>
+          <input id="newsletterEmail" type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe">Join us <span>↗</span></button>
+          <small id="newsletterMessage">Demo form — no email will be sent.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="#top">VELORA<span>.</span><small>COFFEE & COMPANY</small></a>
+      <p>Thoughtfully brewed.<br>Always welcoming.</p>
+      <div class="footer-socials"><a href="#visit">Instagram ↗</a><a href="#visit">Facebook ↗</a></div>
+    </div>
+
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
